@@ -39,16 +39,14 @@ A p-value is the probability of seeing a result at least as extreme as the one o
 
 ## Part 2: Behavioural questions (STAR)
 
-> Edit these with your real details. Keep them true; interviewers ask follow-ups.
-
 ### Story 1: Tell me about a time you solved a difficult problem with data.
-- **Situation:** During my capstone, I worked with [dataset, e.g. a transactions dataset of N rows] that had [problem, e.g. duplicates, inconsistent date formats and X% missing values].
-- **Task:** I needed a clean, reliable dataset to answer [business question] before the project deadline.
-- **Action:** I profiled the data in pandas, removed [N] duplicate records, standardised dates and categories, imputed [column] using the median, and wrote the checks into a reusable cleaning script. I validated the totals against [source/summary].
-- **Result:** The cleaned data let me show [finding, e.g. that X segment drove Y% of revenue]. The script cut my re-run time from [A] to [B], and the repository README documents each step.
+- **Situation:** During my capstone, I worked with a transactions dataset of rows that had duplicates, inconsistent date formats and missing values.
+- **Task:** I needed a clean, reliable dataset to answer business question before the project deadline.
+- **Action:** I profiled the data in pandas, removed duplicate records, standardised dates and categories, imputed using the median, and wrote the checks into a reusable cleaning script. I validated the totals.
+- **Result:** The cleaned data let me show that X segment drove Y% of revenue. The script cut my re-run time, and the repository README documents each step.
 
 ### Story 2: Tell me about a time you worked in a team or handled a challenge or feedback.
-- **Situation:** In [a study group / project / peer review], [specific challenge, e.g. my first chart confused a reviewer].
-- **Task:** I had to [improve the clarity of my analysis / align with teammates on the approach].
-- **Action:** I [asked for specific feedback, simplified the chart to one message, added a clear title and annotation, and re-tested it with a peer].
-- **Result:** [Outcome, e.g. the revised version was understood in under a minute, and the feedback improved my visuals in later assignments].
+- **Situation:** In a study group,while working on a group project, my first chart confused a reviewer.
+- **Task:** I had to improve the clarity of my analysis and align with teammates on the approach.
+- **Action:** I asked for specific feedback, simplified the chart to one message, added a clear title and annotation, and re-tested it with a peer.
+- **Result:** the revised version was understood in under a minute, and the feedback improved my visuals in later assignments.

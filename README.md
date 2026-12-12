@@ -10,7 +10,6 @@ This repository is my job-search toolkit, built at the end of the six-week PLP D
 | What | Link |
 |---|---|
 | GitHub profile | https://github.com/Rosalind-Nduta |
-| LinkedIn capstone post | [paste the direct URL of your post] |
 | LinkedIn profile | https://www.linkedin.com/in/rosa-5a88863a7/ |
 
 ## Pinned repositories (my best work)
@@ -18,19 +17,18 @@ This repository is my job-search toolkit, built at the end of the six-week PLP D
 | Repository | What it shows |
 |---|---|
 | [Capstone repo name](https://github.com/Rosalind-Nduta/[capstone-repo]) | [One line: question answered, dataset, key finding] |
-| [Best assignment repo 1](https://github.com/Rosalind-Nduta/[repo-1]) | [One line: skill demonstrated, e.g. SQL joins and aggregation] |
-| [Best assignment repo 2](https://github.com/Rosalind-Nduta/[repo-2]) | [One line: skill demonstrated, e.g. data cleaning in pandas] |
+| [Best assignment repo 1](https://github.com/Rosalind-Nduta/plp-da-a1-gikomba-stall-analysis]) | [skill demonstrated, e.g. SQL joins and aggregation] |
+| [Best assignment repo 2](https://github.com/Rosalind-Nduta/plp-da-a2-rainfall-advisory]) | [skill demonstrated, e.g. data cleaning in pandas] |
 
 ## All programme repositories
 
 | Assignment | Repository | Focus |
 |---|---|---|
-| A1 | [link] | [topic] |
-| A2 | [link] | [topic] |
-| A3 | [link] | [topic] |
-| A4 | [link] | [topic] |
-| A5 | [link] | [topic] |
-| Capstone | [link] | [topic] |
+| A1 | [https://github.com/Rosalind-Nduta/plp-da-a1-gikomba-stall-analysis] | 
+| A2 | [https://github.com/Rosalind-Nduta/plp-da-a2-rainfall-advisory] | 
+| A3 | [https://github.com/Rosalind-Nduta/plp-da-a3-duka-sales-and-agent-cleanup/tree/main] | 
+| A4 | [https://github.com/Rosalind-Nduta/plp-da-a7-pesapap-growth-analytics] |
+| Capstone | [https://github.com/Rosalind-Nduta/plp-capstone-A-rosalind-muturi] | 
 
 ## What is in this repo
 
@@ -49,4 +47,4 @@ Python (pandas, NumPy, Matplotlib/Seaborn) · SQL · Excel · Data cleaning · E
 
 ## Contact
 
-rosalindmuturi@gmail.com · https://www.linkedin.com/in/rosa-5a88863a7/ · +254 717 563 793
+rosalindmuturi@gmail.com · https://www.linkedin.com/in/rosa-5a88863a7/ · +254 732 777 558
